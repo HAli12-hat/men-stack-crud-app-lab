@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheet/style.css">
+    <title>Display All Cars</title>
+</head>
+<body>
+    <%- include('partials/nav') %>
+    <h1>All Cars Displayed</h1>
+    
+   <% everyCar.forEach((car)=>{ %>
+       <p> <a href="/cars/<%= car.id %> "> <%= car.name %> </a> </p>
+   <%  }) %>
+</body>
+</html>

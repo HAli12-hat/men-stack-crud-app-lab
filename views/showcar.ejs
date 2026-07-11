@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheet/style.css">
+    <title>Display <%=car.name%></title>
+</head>
+<body>
+    <%- include('partials/nav') %>
+    <div id="editBtn">
+   <button id="edit"> <a href="/cars/<%= car._id %>/edit">Edit this car</a> </button>
+   </div>
+
+    <h1>Car Information Display</h1>
+    <p>Car Name: <%= car.name %></p>
+    <p>Car Description: <%= car.description %></p>
+<% if (car.image){ %>
+  <div class="car-image-box">
+    <img src="<%= car.image %>" alt="<%= car.name %>">
+  </div>
+<% } %>
+
+  <form class ="delete-form" action="/cars/<%= car.id %>?_method=DELETE" method="POST">
+  <button type="submit">Delete this car</button>
+
+   
+</form>
+</body>
+</html>

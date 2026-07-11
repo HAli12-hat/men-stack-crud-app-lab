@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheet/style.css">
+    <title>Update <%= car.name %></title>
+</head>
+<body>
+    <%- include('partials/nav') %>
+    <form action="/cars/<%=car.id%>?_method=PUT" method="POST">
+        <h1>Update This Car! 🚗</h1>
+        <label for="name">Vehicle Name</label>
+        <input type="text" id="name" name="name" value="<%=car.name%>">
+
+         <label for="description">Vehicle Description</label>
+        <input type="text" id="description" name="description" value="<%=car.description%>">
+
+        <label for="image">Image URL</label>
+        <input type="text" id="image" name="image" value="<%= car.image%>">
+
+        <button type="submit">Update Car</button>
+    </form>
+
+</body>
+</html>
