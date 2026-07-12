@@ -116,3 +116,7 @@ img {
 .home-text p {
   margin-bottom: 20px;
 }
+
+input{
+    width: 300px
+}
